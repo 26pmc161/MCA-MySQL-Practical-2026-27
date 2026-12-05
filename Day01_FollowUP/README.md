@@ -78,7 +78,7 @@ The following screenshots provide evidence of SQL execution and the correspondin
 
 ### 1. Database and Table Verification
 
-[Screenshot 2026-12-04 235403](https://private-user-images.githubusercontent.com/219702687/730072634-602d0413-f55d-4d66-88c7-46636b0250c8.png)
+<img width="1263" height="687" alt="1F" src="https://github.com/user-attachments/assets/a69f2645-50ed-4c33-88b1-e75882650798" />
 
 ### 2. Department Insertion
 
