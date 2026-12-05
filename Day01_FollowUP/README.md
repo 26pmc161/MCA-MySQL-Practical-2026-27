@@ -78,11 +78,11 @@ The following screenshots provide evidence of SQL execution and the correspondin
 
 ### 1. Database and Table Verification
 
-<img width="1263" height="687" alt="1F" src="https://github.com/user-attachments/assets/a69f2645-50ed-4c33-88b1-e75882650798" />
+<img width="1600" height="681" alt="follow up 1" src="https://github.com/user-attachments/assets/5e135dfd-3ff4-4001-8e07-3611dec4c508" />
 
 ### 2. Department Insertion
 
-[Screenshot 2026-12-04 134204](https://private-user-images.githubusercontent.com/219702687/730113039-ea8386d4-059c-48f9-9e2a-bcdf26555a79.png)
+<img width="1240" height="595" alt="image" src="https://github.com/user-attachments/assets/f1b363fc-d1b4-4a64-bd2b-6d252bd884a4" />
 
 ### 3. Student Insertion
 
@@ -154,4 +154,5 @@ This repository is maintained for academic practice, continuous learning, SQL re
 ---
 
 *Maintained by:* Albin Reji 
+
 *Programme:* MCA | *Academic Year:* 2026–2027
