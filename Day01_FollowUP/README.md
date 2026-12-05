@@ -86,47 +86,33 @@ The following screenshots provide evidence of SQL execution and the correspondin
 
 ### 3. Student Insertion
 
-[Screenshot 2026-12-04 201858](https://private-user-images.githubusercontent.com/219702687/730131613-f77b3670-cbeb-4d4e-83c8-0201006b4d14.png)
+<img width="1342" height="703" alt="3F" src="https://github.com/user-attachments/assets/7d7905c4-7732-47db-bee2-8140c5deb52a" />
 
 ### 4. Course Table Creation and Insertion
 
-[Screenshot 2026-12-05 012017](https://private-user-images.githubusercontent.com/219702687/730134452-fd8d7069-d9bf-4ab8-99b8-5b1dd9eb2bb2.png)
+<img width="1112" height="683" alt="4F" src="https://github.com/user-attachments/assets/14a5e846-2110-415d-a6e4-2a067eb0a397" />
 
 ### 5. Update and Delete Operations
 
-[Screenshot 2026-12-04 211018](https://private-user-images.githubusercontent.com/219702687/730136238-627410f8-1e24-463e-86b9-dacb1db594db.png)
+<img width="1600" height="671" alt="5 1F" src="https://github.com/user-attachments/assets/4f6c076f-a09d-4127-b02a-7b04a7db0ec3" />
 
-[Screenshot 2026-12-04 211123](https://private-user-images.githubusercontent.com/219702687/730136624-47e17c00-186b-4628-bd23-0c3023c94e14.png)
-
-[Screenshot 2026-12-04 211151](https://private-user-images.githubusercontent.com/219702687/730136960-a25629ce-f35d-4367-9ff1-f7282411e3e6.png)
-
-### Safe Mode Change
-
-[Screenshot 2026-12-04 212450](https://private-user-images.githubusercontent.com/219702687/730138271-fa3319de-e2d8-483e-ac60-e3f8e05668c1.png)
+<img width="1600" height="674" alt="5 2F" src="https://github.com/user-attachments/assets/7bbde2fd-633b-418a-ad14-8cfb5a6b5ca7" />
 
 ### 6. Alter Table Operations
 
-*Before:*
+<img width="1600" height="677" alt="6 1F" src="https://github.com/user-attachments/assets/88e68445-a473-4d82-85b1-05499ab03514" />
 
-[Screenshot 2026-12-04 212825](https://private-user-images.githubusercontent.com/219702687/730139666-b015c906-f337-444e-bb39-8ed1eac12750.png)
-
-[Screenshot 2026-12-04 212834](https://private-user-images.githubusercontent.com/219702687/730139855-affaf1fb-a036-4137-9c1a-9f7a36a0dd35.png)
-
-*After:*
-
-[Screenshot 2026-12-04 213744](https://private-user-images.githubusercontent.com/219702687/730140109-f1a49471-067b-441b-876a-9fc59253b2db.png)
-
-[Screenshot 2026-12-04 213754](https://private-user-images.githubusercontent.com/219702687/730140234-d3ff67e8-36dc-4dc5-be1d-0cc79f367386.png)
+<img width="1597" height="677" alt="6 2F" src="https://github.com/user-attachments/assets/3bb30516-76dd-46ff-a240-2d0371895b03" />
 
 ### 7. Data Retrieval and SQL Queries
 
-[Screenshot 2026-12-04 214232](https://private-user-images.githubusercontent.com/219702687/730148152-71b81b6f-0d46-41d6-ae79-325ec7032d0c.png)
+<img width="1598" height="673" alt="7 1F" src="https://github.com/user-attachments/assets/8da71362-2623-486e-8ff2-d332307203b4" />
 
-[Screenshot 2026-12-04 214239](https://private-user-images.githubusercontent.com/219702687/730148318-69cf7955-5de2-4627-88a0-f2c25ab2bb67.png)
+<img width="1600" height="678" alt="7 2F" src="https://github.com/user-attachments/assets/c501b199-d580-4dca-81cc-35c8f5115ad7" />
 
-[Screenshot 2026-12-04 214246](https://private-user-images.githubusercontent.com/219702687/730148546-5ed49476-6e9f-4630-8099-a3e33988f1d3.png)
+<img width="1599" height="677" alt="7 3F" src="https://github.com/user-attachments/assets/da9ce838-9d95-4e6f-9248-cc51f4b7524f" />
 
-[Screenshot 2026-12-04 214251](https://private-user-images.githubusercontent.com/219702687/730148796-ff080ce0-e116-4d95-932f-bb8c325edea5.png)
+<img width="1598" height="680" alt="7 4F" src="https://github.com/user-attachments/assets/3239e32d-2924-44e6-b3bf-4a0a6b2b2dff" />
 
 ---
 
