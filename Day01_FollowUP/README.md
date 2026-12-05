@@ -86,7 +86,7 @@ The following screenshots provide evidence of SQL execution and the correspondin
 
 ### 3. Student Insertion
 
-<img width="1342" height="703" alt="3F" src="https://github.com/user-attachments/assets/7d7905c4-7732-47db-bee2-8140c5deb52a" />
+<img width="1597" height="671" alt="3 F" src="https://github.com/user-attachments/assets/406cdfa6-070c-4f33-bac3-9d827bd5f750" />
 
 ### 4. Course Table Creation and Insertion
 
